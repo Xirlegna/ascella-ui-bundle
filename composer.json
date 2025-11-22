@@ -1,0 +1,24 @@
+{
+  "name": "xirlegna/ascella-ui-bundle",
+  "version": "0.1.0",
+  "type": "symfony-bundle",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Xirlegna\\AscellaUiBundle\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2",
+    "symfony/framework-bundle": "7.3.*",
+    "symfony/twig-bundle": "7.3.*",
+    "symfony/ux-twig-component": "^2.30"
+  },
+  "extra": {
+    "symfony": {
+      "bundle": {
+        "Xirlegna\\AscellaUiBundle\\AscellaUiBundle": "all"
+      }
+    }
+  }
+}
